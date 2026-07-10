@@ -7,69 +7,69 @@
 ## Pages
 
 ### Home
-https://rouge-douceur-boutique-29e98627.zappy5.app
+https://example.com
 Step into a world of burgundy and olive hues at Rouge douceur boutique. Shop curated women&#39;s fashion that blends warmth with modern elegance. Explore the new collection today.
 
 ### Lookbook
-https://rouge-douceur-boutique-29e98627.zappy5.app/lookbook
+https://example.com/lookbook
 Get inspired by our lookbook featuring the season&#39;s must-have blue and black dress silhouettes. Rich textures, earthy tones, and endless styling ideas await your discovery.
 
 ### About
-https://rouge-douceur-boutique-29e98627.zappy5.app/about
+https://example.com/about
 Meet the passion behind Rouge douceur boutique. We craft fashion e commerce for the modern woman, rooted in sophistication, warmth, and a signature earthy palette. Learn more.
 
 ### Contact
-https://rouge-douceur-boutique-29e98627.zappy5.app/contact
+https://example.com/contact
 Need help with sizing or styling? Reach out to Rouge douceur boutique. Let&#39;s find your ideal size 25 jeans in US measurements and more. We&#39;re here to assist you.
 
 ### Products
-https://rouge-douceur-boutique-29e98627.zappy5.app/products
+https://example.com/products
 Our Products - Rouge douceur boutique
 
 ### Cart
-https://rouge-douceur-boutique-29e98627.zappy5.app/cart
+https://example.com/cart
 Your Cart
 
 ### Checkout
-https://rouge-douceur-boutique-29e98627.zappy5.app/checkout
+https://example.com/checkout
 Checkout
 
 ### Login
-https://rouge-douceur-boutique-29e98627.zappy5.app/login
+https://example.com/login
 Customer Login
 
 ### Account
-https://rouge-douceur-boutique-29e98627.zappy5.app/account
+https://example.com/account
 My Account
 
 ### Order Success
-https://rouge-douceur-boutique-29e98627.zappy5.app/order-success
+https://example.com/order-success
 Thank you for your order
 
 ### Product Detail
-https://rouge-douceur-boutique-29e98627.zappy5.app/product/:slug
+https://example.com/product/:slug
 Product Details - Rouge douceur boutique
 
 ### Category
-https://rouge-douceur-boutique-29e98627.zappy5.app/category/:slug
+https://example.com/category/:slug
 Products - Rouge douceur boutique
 
 ### Thank You | Rouge douceur boutique
-https://rouge-douceur-boutique-29e98627.zappy5.app/thank-you
+https://example.com/thank-you
 Rouge douceur boutique - Thank You | Rouge douceur boutique
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://rouge-douceur-boutique-29e98627.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://rouge-douceur-boutique-29e98627.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://rouge-douceur-boutique-29e98627.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -98,8 +98,8 @@ Fashion E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://rouge-douceur-boutique-29e98627.zappy5.app/sitemap.xml
-- Robots: https://rouge-douceur-boutique-29e98627.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://rouge-douceur-boutique-29e98627.zappy5.app/llms-full.txt
-- Products (JSON): https://rouge-douceur-boutique-29e98627.zappy5.app/products.json
-- Products (Google Merchant RSS): https://rouge-douceur-boutique-29e98627.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
