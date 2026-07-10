@@ -1,0 +1,105 @@
+# Rouge douceur boutique — Generative Engine Optimization Map
+
+> An online boutique specializing in women's fashion, featuring a rich and earthy color palette of burgundy and olive. The brand evokes a sophisticated yet grounded aesthetic, blending warmth and elegance suited for the modern woman.
+
+---
+
+## Pages
+
+### Home
+https://rouge-douceur-boutique-29e98627.zappy5.app
+Step into a world of burgundy and olive hues at Rouge douceur boutique. Shop curated women&#39;s fashion that blends warmth with modern elegance. Explore the new collection today.
+
+### Lookbook
+https://rouge-douceur-boutique-29e98627.zappy5.app/lookbook
+Get inspired by our lookbook featuring the season&#39;s must-have blue and black dress silhouettes. Rich textures, earthy tones, and endless styling ideas await your discovery.
+
+### About
+https://rouge-douceur-boutique-29e98627.zappy5.app/about
+Meet the passion behind Rouge douceur boutique. We craft fashion e commerce for the modern woman, rooted in sophistication, warmth, and a signature earthy palette. Learn more.
+
+### Contact
+https://rouge-douceur-boutique-29e98627.zappy5.app/contact
+Need help with sizing or styling? Reach out to Rouge douceur boutique. Let&#39;s find your ideal size 25 jeans in US measurements and more. We&#39;re here to assist you.
+
+### Products
+https://rouge-douceur-boutique-29e98627.zappy5.app/products
+Our Products - Rouge douceur boutique
+
+### Cart
+https://rouge-douceur-boutique-29e98627.zappy5.app/cart
+Your Cart
+
+### Checkout
+https://rouge-douceur-boutique-29e98627.zappy5.app/checkout
+Checkout
+
+### Login
+https://rouge-douceur-boutique-29e98627.zappy5.app/login
+Customer Login
+
+### Account
+https://rouge-douceur-boutique-29e98627.zappy5.app/account
+My Account
+
+### Order Success
+https://rouge-douceur-boutique-29e98627.zappy5.app/order-success
+Thank you for your order
+
+### Product Detail
+https://rouge-douceur-boutique-29e98627.zappy5.app/product/:slug
+Product Details - Rouge douceur boutique
+
+### Category
+https://rouge-douceur-boutique-29e98627.zappy5.app/category/:slug
+Products - Rouge douceur boutique
+
+### Thank You | Rouge douceur boutique
+https://rouge-douceur-boutique-29e98627.zappy5.app/thank-you
+Rouge douceur boutique - Thank You | Rouge douceur boutique
+
+## Legal & Policy
+
+### Privacy Policy
+https://rouge-douceur-boutique-29e98627.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://rouge-douceur-boutique-29e98627.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://rouge-douceur-boutique-29e98627.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Rouge douceur boutique
+An online boutique specializing in women's fashion, featuring a rich and earthy color palette of burgundy and olive. The brand evokes a sophisticated yet grounded aesthetic, blending warmth and elegance suited for the modern woman.
+
+## Target Audience
+- women
+- Fashion-Forward Moms
+- Professional Women on the Go
+- Young Urban Trendsetters
+
+## Industry
+Fashion E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://rouge-douceur-boutique-29e98627.zappy5.app/sitemap.xml
+- Robots: https://rouge-douceur-boutique-29e98627.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://rouge-douceur-boutique-29e98627.zappy5.app/llms-full.txt
+- Products (JSON): https://rouge-douceur-boutique-29e98627.zappy5.app/products.json
+- Products (Google Merchant RSS): https://rouge-douceur-boutique-29e98627.zappy5.app/product-feed.xml
